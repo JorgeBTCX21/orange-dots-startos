@@ -7,7 +7,7 @@ export const current = VersionInfo.of({
     es_ES: 'Primer paquete de Orange Dots para StartOS.',
     de_DE: 'Erstes StartOS-Paket von Orange Dots.',
     pl_PL: 'Pierwszy pakiet Orange Dots dla StartOS.',
-    fr_FR: 'Premier paquet StartOS de Orange Dots.',
+    fr_FR: "Premier paquet StartOS d'Orange Dots.",
   },
   migrations: {
     up: async ({ effects }) => {},
