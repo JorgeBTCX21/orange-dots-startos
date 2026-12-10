@@ -4,6 +4,9 @@
 
 # Orange Dots on StartOS
 
+> [!WARNING]
+> **Not tested on a real StartOS server yet.** The package builds for x86_64 and aarch64, but nobody has confirmed that it installs and runs. If you try it, please [open an issue](https://github.com/JorgeBTCX21/orange-dots-startos/issues) and tell us how it went. Never paste your xpub, descriptor or addresses there.
+
 > Everything not listed in this document behaves as in upstream Orange Dots.
 
 [Orange Dots](https://github.com/JorgeBTCX21/orange-dots) draws every bitcoin entry of a wallet as an orange dot on the price chart, with the average cost and the return. It is watch-only.
