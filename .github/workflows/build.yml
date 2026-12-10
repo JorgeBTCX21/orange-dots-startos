@@ -1,0 +1,24 @@
+name: Build
+
+# Type-checks the package and builds the x86_64 and aarch64 .s9pk files, which
+# are kept for 14 days as artifacts of the run. Nothing is published.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['master']
+    paths-ignore: ['*.md']
+  pull_request:
+    branches: ['master']
+    paths-ignore: ['*.md']
+
+permissions: {}
+
+concurrency:
+  group: package-build-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    permissions:
+      contents: read
+    uses: Start9Labs/start-technologies/.github/workflows/build.yml@master
